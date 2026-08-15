@@ -1,8 +1,8 @@
-# 🔬 Patent Innovation Predictor
+# 🔬**Patent Research AI Agent**
 
 > **An agentic AI system for patent trend analysis and future technology prediction**, built with **Ollama, OpenSearch, and CrewAI**.
 
-[![Patent Innovation Predictor](https://img.shields.io/badge/Patent%20Innovation%20Predictor-FF0000?logo=youtube\&logoColor=white\&style=for-the-badge)](https://www.youtube.com/watch?v=uhWXMrpS8Gg&list=PL0x86ZW374m3yeuDQ0iJ7KWRoYo1RqhvF)
+
 
 ---
 
@@ -301,10 +301,6 @@ The current implementation focuses on **patent trend analysis and future technol
 The architecture is designed around a multi-agent approach so that different stages of the research process can be handled by specialized components.
 
 ---
-
-## 📺 Project Walkthrough
-
-[![Watch the Project Walkthrough](https://img.shields.io/badge/▶%20Watch%20Project%20Walkthrough-FF0000?style=for-the-badge)](https://www.youtube.com/watch?v=uhWXMrpS8Gg&list=PL0x86ZW374m3yeuDQ0iJ7KWRoYo1RqhvF)
 
 ---
 
